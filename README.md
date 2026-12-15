@@ -16,7 +16,7 @@ ___
 
 # The Yura Fonts
 
-The Yura Fonts are a collection of fonts consisting of **Yura Mono**, **Yura Sans** and **Yura Slab.**
+The Yura Fonts are a collection of fonts consisting of **Yura Mono**, **Yura Sans** (Flex and Narrow count) and **Yura Slab.**
 
 ## Features
 
@@ -29,13 +29,17 @@ The Yura Fonts are a collection of fonts consisting of **Yura Mono**, **Yura San
 
 Thin, Extralight, Light, Regular, Medium, Semibold, Bold, Extrabold, Black (with added italics).
 
+**Yura Sans Narrow:** Regular, Bold (with added italics).
+
+**Yura Sans Flex:** Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Black, in 6 widths, with italics.
+
 ## Scripts included
 
 The Yura Fonts have support for the LCG family (Latin, Cyrillic, Greek), Braille, Armenian, mathematical symbols, the IPA (International Phonetic Alphabet), Cyrillic variants (Bulgarian Cyrillic), box-drawing elements, technical symbols, and most of the Mathematical Alphanumeric Symbols.
 
 ### Languages included
 
-Yura Mono, Slab and Sans all have support for 248 languages, those being:
+Yura Mono, Slab and Sans (Flex and Narrow) all have support for 248 languages, those being:
 Abkhazian, Afar, Afrikaans, Aghem, Akan, Akoose, Albanian, Anii, Aragonese, Armenian, Asturian, Asu, Atsam, Azerbaijani, Bafia, Baluchi (Latin), Bambara, Basaa, Bashkir, Basque, Belarusian, Bemba, Bena, Betawi, Bosnian, Breton, Bulgarian, Buriat, Caddo, Catalan, Cebuano, Central Atlas Tamazight, Chechen, Chickasaw, Chiga, Chinese (Latin), Choctaw, Church Slavic, Chuvash, Colognian, Cornish, Corsican, Croatian, Czech, Danish, Duala, Dutch, Embu, English, Erzya, Esperanto, Estonian, Ewe, Ewondo, Faroese, Filipino, Finnish, French, Friulian, Fula, Ga, Galician, Ganda, German, Greek, Guarani, Gusii, Haitian Creole, Hausa, Hawaiian, Hindi (Latin), Hungarian, Icelandic, Ido, Igbo, Inari Sami, Indonesian, Interlingua, Interlingue, Inuktitut (Latin), Irish, Italian, Javanese, Jju, Jola-Fonyi, Kabuverdianu, Kabyle, Kaingang, Kako, Kalaallisut, Kalenjin, Kamba, Kara-Kalpak, Kazakh, Kenyang, Kikuyu, Kinyarwanda, Konkani (Latin), Koyra Chiini, Koyraboro Senni, Kpelle, Kurdish, Kuvi, Kwasio, Kyrgyz, Kʼicheʼ, Lakota, Langi, Latgalian, Latin, Latvian, Laz, Ligurian, Lingala, Lithuanian, Lojban, Lombard, Low German, Lower Sorbian, Luba-Katanga, Lule Sami, Luo, Luxembourgish, Luyia, Macedonian, Machame, Makhuwa, Makhuwa-Meetto, Makonde, Malagasy, Malay, Maltese, Manx, Mapuche, Masai, Meru, Metaʼ, Mi'kmaw, Mohawk, Moksha, Mongolian, Morisyen, Mundang, Muscogee, Māori, Nama, Navajo, Ngiemboon, Ngomba, Nheengatu, Nigerian Pidgin, North Ndebele, Northern Frisian, Northern Sami, Northern Sotho, Norwegian, Norwegian Bokmål, Norwegian Nynorsk, Nuer, Nyanja, Nyankole, Obolo, Occitan, Okanagan, Oromo, Ossetic, Pali, Papiamento, Piedmontese, Pijin, Polish, Portuguese, Prussian, Quechua, Qʼeqchiʼ, Riffian, Romanian, Romansh, Rombo, Rundi, Russian, Rwa, Saho, Samburu, Samogitian, Sango, Sangu, Sardinian, Scottish Gaelic, Sena, Serbian, Shambala, Shona, Sicilian, Sidamo, Silesian, Skolt Sami, Slovak, Slovenian, Soga, Somali, South Ndebele, Southern Sami, Southern Sotho, Spanish, Sundanese, Swahili, Swati, Swedish, Swiss German, Tachelhit (Latin), Taita, Tajik, Taroko, Tasawaq, Tatar, Teso, Tok Pisin, Toki Pona, Tongan, Tsonga, Tswana, Turkish, Turkmen, Tuvinian, Tyap, Ukrainian, Upper Sorbian, Uzbek, Vai (Latin), Venda, Venetian, Vietnamese, Volapük, Vunjo, Walloon, Walser, Warlpiri, Welsh, Western Frisian, Wolof, Xhosa, Yakut, Yangben, Yoruba, Zarma, Zhuang, and Zulu.
 
 # Installation
@@ -79,4 +83,4 @@ Add the following to your settings.json file:
 
 ___
 
-*Yura Mono is a derivative build of Iosevka and is licensed under the SIL Open Font License 1.1. See the LICENSE file for details.*
+*Yura Fonts are a derivative build of Iosevka and is licensed under the SIL Open Font License 1.1. See the LICENSE file for details.*
